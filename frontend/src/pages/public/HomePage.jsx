@@ -1,26 +1,16 @@
 import { Link } from 'react-router-dom';
 
+import colombiaLogo from '../../assets/Colombia Co N.png';
+import ecuadorLogo from '../../assets/Ecuador Co N.png';
+import chileLogo from '../../assets/Chile Co N.png';
+import argentinaLogo from '../../assets/Argentina Comparte.png';
+import latamLogo from '../../assets/Latinoamérica Co B.png';
+
 const countries = [
-  {
-    slug: 'colombia',
-    code: '🇨🇴',
-    name: 'Colombia'
-  },
-  {
-    slug: 'ecuador',
-    code: '🇪🇨',
-    name: 'Ecuador'
-  },
-  {
-    slug: 'argentina',
-    code: '🇦🇷',
-    name: 'Argentina'
-  },
-  {
-    slug: 'chile',
-    code: '🇨🇱',
-    name: 'Chile'
-  }
+  { slug: 'colombia', logo: colombiaLogo, name: 'Colombia' },
+  { slug: 'ecuador', logo: ecuadorLogo, name: 'Ecuador' },
+  { slug: 'chile', logo: chileLogo, name: 'Chile' },
+  { slug: 'argentina', logo: argentinaLogo, name: 'Argentina' }
 ];
 
 export default function HomePage() {
@@ -52,14 +42,20 @@ export default function HomePage() {
                 className="country-card"
                 onClick={() => saveCountry(country.slug)}
               >
-                <strong>{country.code}</strong>
-                <span>{country.name}</span>
+                <img
+                  src={country.logo}
+                  alt={country.name}
+                  className="country-logo"
+                />
               </Link>
             ))}
 
             <div className="country-card country-main">
-              <strong>🌎</strong>
-              <span>Latinoamérica Comparte</span>
+              <img
+                src={latamLogo}
+                alt="Latinoamérica Comparte"
+                className="country-logo"
+              />
             </div>
           </div>
 

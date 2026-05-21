@@ -184,10 +184,10 @@ Rutas protegidas por JWT + roles:
 **Backend (`backend/.env`)**
 ```env
 PORT=3001
-SUPABASE_URL=https://znwbbxtgzsvmynbvwojq.supabase.co
-SUPABASE_ANON_KEY=...
-SUPABASE_SERVICE_ROLE_KEY=...
-JWT_SECRET=clave_super_segura_cms_multipais_santotomas_26
+SUPABASE_URL=<tu-url-de-supabase>
+SUPABASE_ANON_KEY=<tu-anon-key>
+SUPABASE_SERVICE_ROLE_KEY=<tu-service-role-key>
+JWT_SECRET=<tu-clave-secreta>
 JWT_EXPIRES_IN=2h
 ```
 

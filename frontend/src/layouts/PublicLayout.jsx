@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate, useParams } from 'react-router-dom';
+import logoBlanco from '../assets/Logo Blanco.png';
 
 const countries = [
   { slug: 'colombia',  flag: '🇨🇴', name: 'Colombia' },
@@ -39,7 +40,7 @@ export default function PublicLayout() {
     <div className="public-site">
       <header className="public-navbar">
         <Link to="/" className="public-logo">
-          🌎 Latinoamérica Comparte
+          <img src={logoBlanco} alt="Latinoamérica Comparte" className="public-logo-img" />
         </Link>
 
         <nav className="public-menu">

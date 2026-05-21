@@ -35,7 +35,7 @@ export default function HomePage() {
           </p>
 
           <div className="country-selector">
-            {countries.map((country) => (
+            {countries.slice(0, 2).map((country) => (
               <Link
                 key={country.slug}
                 to={`/paises/${country.slug}/noticias`}
@@ -57,6 +57,21 @@ export default function HomePage() {
                 className="country-logo"
               />
             </div>
+
+            {countries.slice(2).map((country) => (
+              <Link
+                key={country.slug}
+                to={`/paises/${country.slug}/noticias`}
+                className="country-card"
+                onClick={() => saveCountry(country.slug)}
+              >
+                <img
+                  src={country.logo}
+                  alt={country.name}
+                  className="country-logo"
+                />
+              </Link>
+            ))}
           </div>
 
           <p className="public-description">
